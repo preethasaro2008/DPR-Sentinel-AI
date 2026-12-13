@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Backups and temporary files
+.backups/
+*.bak
+patch_verified_promotion.py
+ConflictCategory
+
+# Confidential data and PDFs
+data/
+sample_pdfs/
+*.pdf
+
+# Secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
